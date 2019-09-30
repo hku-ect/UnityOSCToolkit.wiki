@@ -6,7 +6,7 @@ OSC Data sent by the *NatNet2OSCBridge* needs to be received in Unity. To make t
 
  * Create an empty gameobject in your scene
  * Select it, click Add Component, and add the *Optitrack OSC Client*
- * Edit the settings on the client to reflect:
+ * Edit the component settings to reflect:
    * The default *osc receive port* should be **6200**
    * Scale default should be **1**
    * Make sure **flip X** is *checked*
@@ -19,7 +19,7 @@ When tracking Rigidbodies in Unity, it's important to remember that we *configur
 
  * Either create an empty gameobject, or use the client gameobject (from the previous step)
  * Add a *Optritrack Rigidbody* component
- * Edit the settings on the client to reflect:
+ * Edit the component settings to reflect:
    * The *name* should be the exact name (case sensitive) that is sent from Motive (**important: don't use spaces!**)
    * The *prefab* should be an object *from your scene* **or** *from your project folder*, to set it:
      * Find the object in your hierarchy / project window, and *drag & drop* it on the *prefab* field
@@ -28,3 +28,15 @@ When tracking Rigidbodies in Unity, it's important to remember that we *configur
     * The last two checkboxes control if *objects should disappear when they are **momentarily missing** from mocap data, or **not present** in the mocap recording at all*. They are on by default, which means if an object is not seen by the motion capture system, it's also not seen in the Unity scene.
 
 ## Tracking a Skeleton
+
+When tracking a skeleton the setup is slightly different, because we are *replacing Unity's standard animation system with OSC data*. This means we replace an existing component, which is *on the character we would like to track*. To set this up:
+
+ * Add a rigged character model to your scene.
+ * Select it, and check that it has an *Animator* component.
+ * Add an *Optitrack Skeleton Animator* component.
+ * Edit the component settings to reflect:
+    * The *Skeleton Asset Name* should be the exact name (case sensitive) that is sent from Motive (**important: don't use spaces!**)
+    * The *Avatar* should be the same avatar that is active on the *Animator Component*. The easiest way to set it is:
+      * Click on the *Avatar field* of the *Animator Component*, which will select the avatar in your *Project Window*
+      * **Drag & Drop** the avatar from your *Project Window* to the *Avatar field* of your *Optitrack Skeleton Animator*
+    * **don't forget** to Remove the *Animator* component (right click its name -> Remove Component)
