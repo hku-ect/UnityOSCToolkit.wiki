@@ -5,6 +5,7 @@ This is a collection of guides for specific purposes. If you have suggestions fo
 ---
 
 ## Basic Setup
+- [Importing into your own project](https://github.com/hku-ect/UnityOSCToolkit/wiki/Importing-into-your-own-project)
 - [Client creation, Rigidbody and Skeleton tracking](https://github.com/hku-ect/UnityOSCToolkit/wiki/Client-creation,-Rigidbody-and-Skeleton-tracking)
 
 ## Intermediate Cases
