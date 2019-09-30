@@ -1,5 +1,3 @@
-# Client creation, Rigidbody and Skeleton tracking
-
 This guide assumes you have successfully imported the OSCToolkit into your project. If you have not done this, see the previous guide on [Importing into your project](https://github.com/hku-ect/UnityOSCToolkit/wiki/Importing-into-your-own-project).
 
 ## Creating a Client
