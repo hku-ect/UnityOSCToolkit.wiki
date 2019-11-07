@@ -4,7 +4,7 @@ This is a collection of guides for specific purposes. If you have suggestions fo
 
 ---
 ## FAQ
-Go to the [Frequently Asked Questions]() page.
+Go to the [Frequently Asked Questions](https://github.com/hku-ect/UnityOSCToolkit/wiki/FAQ) page.
 
 ## Basic Setup
 - [Importing into your own project](https://github.com/hku-ect/UnityOSCToolkit/wiki/Importing-into-your-own-project)
